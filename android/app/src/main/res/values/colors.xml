@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="wifex_background">#05070D</color>
+    <color name="wifex_background_alt">#070C16</color>
+    <color name="wifex_surface">#0B1120</color>
+    <color name="wifex_primary">#2F6BFF</color>
+    <color name="wifex_cyan">#00E5FF</color>
+    <color name="ic_launcher_background">#010103</color>
+</resources>
